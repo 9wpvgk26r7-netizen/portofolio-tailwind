@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>contact</title>
+  <meta name="description" content="Lees meer over Amadou Fall, software developer in opleiding.">
+  <meta name="keywords" content="Amadou Fall, software developer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      font-family: "Sora", sans-serif;
+    } 
+    </style>
+
+</head>
+
+<body class="min-h-screen flex flex-col">
+  <header>
+   <nav class="bg-[#fff] shadow-md">
+      <ul class="flex space-x-4 justify-end p-4">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="over-mij.html">Over mij</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+ <main class="flex-1 bg-gray-100 flex p-16">
+    <section class="flex flex-col items-center w-full ">
+      <h2 class="font-bold mb-8 text-4xl">Neem contact op</h2>
+      <p class="mb-6">Heb je vragen of wil je samenwerken? Vul dan het formulier hieronder in!</p>
+ 
+      <div class="bg-[#fff] p-10 rounded-3xl border border-black-100">
+        <form class=" flex flex-col items-center " action="#" method="post">
+          <label for="naam">Naam</label>
+          <input class="mb-4 border-2 border-black-100 py-2 px-4 rounded-3xl" type="text" id="naam" name="naam" placeholder="Je naam" required >
+ 
+          <label for="email">E-mail</label>
+          <input class="mb-4 border-2 border-black-100 py-2 px-4 rounded-3xl" type="email" id="email" name="email" placeholder="Je e-mailadres" required>
+ 
+          <label for="bericht">Bericht</label>
+          <textarea class="mb-4 border-2 border-black-100 py-2 px-4 rounded-3xl" id="bericht" name="bericht" rows="5" placeholder="Je bericht..." required></textarea>
+ 
+          <button class="rounded-3xl py-2 px-4  bg-[#000] text-white" type="submit">Verzenden</button>
+        </form>
+      </div>
+    </section>
+  </main>
+ 
+  <footer class="bg-[#fff]">
+    <div class="flex">
+
+      <div class="p-7">
+        <h3 class="font-bold">Over deze portfolio</h3>
+        <p>Deze portfolio toont mijn vaardigheden en voortgang binnen mijn opleiding tot software developer.</p>
+      </div>
+
+
+      <div class="p-7">
+        <h3 class="font-bold">Contact</h3>
+        <p><a href="mailto:amadoufall5555@gmail.com">amadoufall5555@gmail.com</a></p>
+        <p>School: Techniek College</p>
+        <p>Locatie: Alexander, Rotterdam</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="p-4">&copy; 2026 Amadou Fall Portfolio</p>
+    </div>
+  </footer>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="contact.js"></script>
+
+</body>
+</html>
